@@ -1,0 +1,28 @@
+/* Tambahan khusus demo statis GitHub Pages */
+.pita-demo {
+  position: sticky; top: 0; z-index: 60;
+  display: flex; gap: .6rem; align-items: center; justify-content: center; flex-wrap: wrap;
+  padding: .5rem 1rem; font-size: .82rem; line-height: 1.4; text-align: center;
+  background: #fbe7c6; color: #4a3210; border-bottom: 1px solid #e9c98f;
+}
+.pita-demo b:first-child {
+  background: #8a4b12; color: #fff; border-radius: 999px; padding: .1rem .55rem; letter-spacing: .08em; font-size: .72rem;
+}
+.pita-masuk {
+  position: fixed; top: .8rem; left: 50%; transform: translateX(-50%);
+  border: 1px solid #e9c98f; border-radius: 999px; box-shadow: 0 6px 18px rgba(0, 0, 0, .18);
+  max-width: calc(100% - 1.6rem);
+}
+.petunjuk-demo {
+  margin: .9rem 0 0; padding: .55rem .7rem; border-radius: 12px; text-align: center;
+  font-size: .8rem; color: #4a3210; background: rgba(251, 231, 198, .9);
+}
+.pesan-demo {
+  position: fixed; left: 50%; bottom: 1.2rem; transform: translate(-50%, 1rem); z-index: 100;
+  max-width: min(420px, calc(100% - 2rem)); padding: .75rem 1rem; border-radius: 14px;
+  background: #15393f; color: #fff; font-size: .88rem; line-height: 1.45; text-align: center;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, .28); opacity: 0; pointer-events: none;
+  transition: opacity .2s ease, transform .2s ease;
+}
+.pesan-demo.tampil { opacity: 1; transform: translate(-50%, 0); }
+@media (prefers-reduced-motion: reduce) { .pesan-demo { transition: none; } }
