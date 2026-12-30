@@ -435,6 +435,7 @@ input.kapital::placeholder { text-transform: none; }
 .ttd-kertas { display: flex; justify-content: flex-end; align-items: center; gap: 1rem; margin-top: 1.4rem; font-size: .86rem; }
 .qr-kosong { width: 92px; height: 92px; border: 2px dashed #b9c2cc; border-radius: 6px; display: grid; place-items: center; text-align: center; font-size: .66rem; color: var(--redup); line-height: 1.2; }
 .blok-ttd { text-align: center; min-width: 240px; }
+.blok-ttd .qr-kosong { margin: .6rem auto; }
 .ruang-ttd { height: 62px; display: grid; place-items: center; color: #b9c2cc; font-size: .72rem; font-style: italic; }
 .kaki-kertas { margin-top: 1.2rem; border-top: 1px solid #ccc; padding-top: .4rem; font-size: .74rem; color: var(--redup); }
 .kosong-laporan { margin-top: 1.2rem; display: flex; gap: 1rem; align-items: center; background: #fff; border-radius: var(--sudut); padding: 1.3rem 1.4rem; box-shadow: var(--bayang); color: var(--redup); }
