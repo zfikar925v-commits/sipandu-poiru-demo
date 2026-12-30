@@ -41,7 +41,12 @@
     // Laporan: tampilkan pratinjau rekap yang dipilih, atau buka PDF contoh.
     if (/\.pdf$/.test(tujuan)) {
       window.open(tujuan, '_blank', 'noopener');
-      pesan('Membuka contoh laporan PDF (Jumlah Penduduk, dengan kop dan tanda tangan QR).');
+      pesan('Membuka contoh laporan PDF, dengan kop dan tanda tangan QR.');
+      return;
+    }
+    if (/\.xlsx$/.test(tujuan)) {
+      window.location.href = tujuan;
+      pesan('Mengunduh contoh laporan Excel.');
       return;
     }
     if (/laporan(-r\d+)?\.html$/.test(tujuan)) {
