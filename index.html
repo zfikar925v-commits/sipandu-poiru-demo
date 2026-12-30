@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Masuk · SIPANDU POIRU</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+    <link rel="stylesheet" href="css/sipandu.css">
+    <script src="js/sipandu.js" defer></script>
+        <script type="module" src="js/senja-numfor.js"></script>
+    <link rel="stylesheet" href="css/demo.css">
+    <script src="js/demo.js" defer></script>
+</head>
+<body>
+<div class="pita-demo pita-masuk" role="note"><b>DEMO</b> Pratinjau tampilan dengan data contoh fiktif</div>
+<main class="masuk" >
+    
+    <canvas class="masuk-3d" data-senja aria-hidden="true"></canvas>
+    <div class="tirai-masuk" data-tirai aria-hidden="true"><span>Membuka rumah data…</span></div>
+
+    <div class="kartu-masuk" data-kartu-kaca>
+        <span class="kilau-kaca" aria-hidden="true"></span>
+        <div class="lambang-masuk"><img src="img/lambang-biak.png" alt="Lambang Kabupaten Biak Numfor" width="290" height="360" class="gambar-lambang">
+</div>
+        <p class="pemda">Pemerintah Kabupaten Biak Numfor</p>
+        <h1>SIPANDU POIRU</h1>
+        <p class="sub">Sistem Informasi Pendataan Penduduk Distrik Poiru</p>
+
+                
+        <form method="get" action="beranda.html" data-demo-belum novalidate data-form-masuk>
+                        <div class="isian">
+                <label for="username">Nama pengguna atau email</label>
+                <div class="kotak-isian">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+        <circle cx="12" cy="7.5" r="4"/><path d="M4 20.5c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5v.5H4z"/>
+        </svg>
+                    <input id="username" type="text" value="" autocomplete="username" autocapitalize="none" spellcheck="false" required autofocus
+                           >
+                </div>
+                            </div>
+
+            <div class="isian">
+                <label for="password">Sandi</label>
+                <div class="kotak-isian">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+        <path d="M12 2a5 5 0 0 1 5 5v2.5h.5A1.5 1.5 0 0 1 19 11v9a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 5 20v-9a1.5 1.5 0 0 1 1.5-1.5H7V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v2.5h6V7a3 3 0 0 0-3-3zm0 9.5a1.5 1.5 0 0 0-1 2.6V18a1 1 0 0 0 2 0v-1.9a1.5 1.5 0 0 0-1-2.6z"/>
+        </svg>
+                    <input id="password" type="password" autocomplete="current-password" required>
+                    <button type="button" class="lihat-sandi" data-lihat-sandi="password" aria-label="Tampilkan sandi"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+        <path d="M12 5c5 0 8.6 3.6 10 6.4a1.4 1.4 0 0 1 0 1.2C20.6 15.4 17 19 12 19S3.4 15.4 2 12.6a1.4 1.4 0 0 1 0-1.2C3.4 8.6 7 5 12 5zm0 3.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z"/>
+        </svg>
+</button>
+                </div>
+                            </div>
+
+            <button type="submit" class="tombol tombol-penuh">Masuk</button>
+        </form>
+
+        <p class="petunjuk-demo">Demo: ketik nama dan sandi apa saja, lalu tekan <b>Masuk</b>.</p>
+        <div class="kaki-masuk">
+            Akun dibuat oleh <strong>Admin Distrik Poiru</strong>.<br>Lupa sandi? Hubungi Admin untuk reset.
+        </div>
+    </div>
+
+    <div class="keterangan-3d">
+        <span data-jam>Rabu, 30 Desember 2026 · 11:54 WIT</span>
+        <span>Ilustrasi: senja di pesisir Pulau Numfor · rumah Rumsram · perahu Manjur · sembilan kampung</span>
+    </div>
+</main>
+</body>
+</html>
